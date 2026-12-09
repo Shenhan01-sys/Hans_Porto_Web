@@ -107,7 +107,7 @@ function allProjects() {
       date: p.year,
       line: p.what,
       text: `${p.title} ${p.what} ${p.stack}`,
-      detail: [`${p.title} (${p.year})`, p.what, `Stack: ${p.stack}`, p.link ? `Link: ${p.link.label} ${p.link.href}` : "No public link."],
+      detail: [`${p.title} (${p.year})`, p.what, `Stack: ${p.stack}`, p.links?.length ? `Links: ${p.links.map((l) => `${l.label} ${l.href}`).join(" | ")}` : "No public link."],
     })),
   ];
 }
