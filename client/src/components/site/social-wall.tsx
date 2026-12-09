@@ -16,8 +16,8 @@ declare global {
   }
 }
 
-const SOURCE: Record<Embed["kind"], string> = { youtube: "YouTube", instagram: "Instagram", tiktok: "TikTok", linkedin: "LinkedIn", x: "X" };
-const VIDEO = (e: Embed) => e.kind === "youtube" || e.kind === "tiktok" || e.shape === "tall";
+const SOURCE: Record<Embed["kind"], string> = { youtube: "YouTube", instagram: "Instagram", tiktok: "TikTok", linkedin: "LinkedIn", x: "X", drive: "Google Drive" };
+const VIDEO = (e: Embed) => e.kind === "youtube" || e.kind === "tiktok" || e.kind === "drive" || e.shape === "tall";
 const ASPECT: Record<Embed["shape"], string> = { square: "aspect-square", tall: "aspect-[3/4]", wide: "aspect-video", text: "aspect-[4/3]" };
 
 const fmt = (d?: string) => (d ? (d.length === 4 ? d : new Date(d).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" })) : "");
@@ -27,10 +27,17 @@ function href(e: Embed) {
   if (e.kind === "instagram") return e.url;
   if (e.kind === "tiktok") return `https://www.tiktok.com/@${e.user}/video/${e.id}`;
   if (e.kind === "linkedin") return `https://www.linkedin.com/feed/update/${e.urn}`;
+  if (e.kind === "drive") return `https://drive.google.com/file/d/${e.id}/view`;
   return e.url;
 }
 
-export function SocialWall() {
+type WallProps = { items?: Embed[]; title?: string; intro?: string };
+
+export function SocialWall({
+  items = embeds,
+  title = "From social media",
+  intro = "Covers are stored here. A post loads from its network only when you open it.",
+}: WallProps) {
   const [open, setOpen] = useState<number | null>(null);
   const opener = useRef<HTMLButtonElement | null>(null);
   const wall = useRevealGroup<HTMLUListElement>();
@@ -38,12 +45,12 @@ export function SocialWall() {
   return (
     <div>
       <div className="flex flex-wrap items-end justify-between gap-s-2">
-        <h3 className="font-display text-h3">From social media</h3>
-        <p className="max-w-[46ch] text-ink-2">Covers are stored here. A post loads from its network only when you open it.</p>
+        <h3 className="font-display text-h3">{title}</h3>
+        <p className="max-w-[46ch] text-ink-2">{intro}</p>
       </div>
 
       <ul ref={wall} className="mt-s-4 columns-1 gap-s-3 sm:columns-2 lg:columns-3">
-        {embeds.map((e, i) => (
+        {items.map((e, i) => (
           <li key={`${e.kind}-${e.title}`} data-reveal data-reveal-index={i % 6} className="mb-s-3 break-inside-avoid">
             <button
               type="button"
@@ -87,7 +94,7 @@ export function SocialWall() {
       </ul>
 
       <PostDialog
-        embed={open === null ? null : embeds[open]}
+        embed={open === null ? null : items[open]}
         onClose={() => {
           setOpen(null);
           window.setTimeout(() => opener.current?.focus(), 0);
@@ -205,6 +212,19 @@ function EmbedFrame({ embed }: { embed: Embed }) {
     };
   }, [embed]);
 
+  if (embed.kind === "drive") {
+    return (
+      <div className="relative aspect-video w-full">
+        <iframe
+          src={`https://drive.google.com/file/d/${embed.id}/preview`}
+          title={embed.title}
+          className="absolute inset-0 h-full w-full"
+          allow="autoplay; encrypted-media; fullscreen"
+          allowFullScreen
+        />
+      </div>
+    );
+  }
   if (embed.kind === "youtube") {
     return (
       <div className="relative aspect-video w-full">

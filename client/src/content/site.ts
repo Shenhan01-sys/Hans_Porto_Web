@@ -583,7 +583,29 @@ export type Embed = {
   | { kind: "tiktok"; id: string; user: string }
   | { kind: "linkedin"; urn: string }
   | { kind: "x"; url: string }
+  | { kind: "drive"; id: string }
 );
+
+// Project demos and pitches, newest first. Covers are saved in /images/social like the wall below.
+export const demos: Embed[] = [
+  { kind: "drive", id: "1dhR9tRG2SYwqxLs3qzvoRt8ohwEs9oki", date: "2026-12-08", title: "x407: semi-final live judging at ETHGlobal Agentic Markets", cover: "/images/work/x407.jpg", coverAlt: "x407 landing page.", shape: "wide" },
+  { kind: "youtube", id: "RB9hKSLarJo", date: "2026-10-27", title: "JitsuinFi: private invoice financing on Zcash, ZECATHON 2026", cover: "/images/social/yt-RB9hKSLarJo.jpg", coverAlt: "JitsuinFi video cover.", shape: "wide" },
+  { kind: "youtube", id: "_TShq9aBE7I", date: "2026-10-13", title: "Nusastakes pitch: every city is a fund, Monad Metropolis", cover: "/images/social/yt-_TShq9aBE7I.jpg", coverAlt: "Nusastakes pitch video cover.", shape: "wide" },
+  { kind: "youtube", id: "dUHetP5nkkg", date: "2026-10-13", title: "Nusastakes live demo on Monad testnet", cover: "/images/social/yt-dUHetP5nkkg.jpg", coverAlt: "Nusastakes live demo video cover.", shape: "wide" },
+  { kind: "youtube", id: "J6NDZihN0oY", date: "2026-10-13", title: "Nusastakes and Chainlink CRE: the workflow that guards each city's money", cover: "/images/social/yt-J6NDZihN0oY.jpg", coverAlt: "Nusastakes Chainlink CRE video cover.", shape: "wide" },
+  { kind: "youtube", id: "91qeIOm09do", date: "2026-10-13", title: "Nusastakes: one Mera passkey is the whole account, no seed phrase and no gas", cover: "/images/social/yt-91qeIOm09do.jpg", coverAlt: "Nusastakes passkey video cover.", shape: "wide" },
+  { kind: "youtube", id: "C98L_aHuNG4", date: "2026-10-13", title: "Nusastakes: the mayor's sealed strategy book with Mera PRF", cover: "/images/social/yt-C98L_aHuNG4.jpg", coverAlt: "Nusastakes strategy book video cover.", shape: "wide" },
+  { kind: "youtube", id: "6lldM9-cruw", date: "2026-10-07", title: "Fabius demo, Indonesia Web3 Hackathon (3rd place, AI Agents track)", cover: "/images/social/yt-6lldM9-cruw.jpg", coverAlt: "Fabius demo video cover.", shape: "wide" },
+  { kind: "youtube", id: "2TD4bl1RJBw", date: "2026-10-06", title: "Lencana demo, Indonesia Web3 Hackathon (2nd place, Consumer Apps track)", cover: "/images/social/yt-2TD4bl1RJBw.jpg", coverAlt: "Lencana demo video cover.", shape: "wide" },
+  { kind: "youtube", id: "oRMmWb_kLZA", date: "2026-10-01", title: "Stax demo, Indonesia Web3 Hackathon", cover: "/images/social/yt-oRMmWb_kLZA.jpg", coverAlt: "Stax demo video cover.", shape: "wide" },
+  { kind: "youtube", id: "467iT1P9PQ4", date: "2026-09-30", title: "Tessera demo, Indonesia Web3 Hackathon", cover: "/images/social/yt-467iT1P9PQ4.jpg", coverAlt: "Tessera demo video cover.", shape: "wide" },
+  { kind: "youtube", id: "ew1Bv9o6NqE", date: "2026-09-29", title: "Claudelance demo, Indonesia Web3 Hackathon", cover: "/images/social/yt-ew1Bv9o6NqE.jpg", coverAlt: "Claudelance demo video cover.", shape: "wide" },
+  { kind: "youtube", id: "2yY_QweTlko", date: "2026-09-03", title: "Fluxa: exit liquidity for tokenized RWAs, a Uniswap v4 hook", cover: "/images/social/yt-2yY_QweTlko.jpg", coverAlt: "Fluxa video cover.", shape: "wide" },
+  { kind: "youtube", id: "sILtepxqsEY", date: "2026-08-22", title: "AMPERA pitch deck, PLN ICE 2026", cover: "/images/social/yt-sILtepxqsEY.jpg", coverAlt: "AMPERA pitch deck video cover.", shape: "wide" },
+  { kind: "youtube", id: "BqNcj_qO43A", date: "2026-06-10", title: "zer0Gig: the agentic economy on 0G", cover: "/images/social/yt-BqNcj_qO43A.jpg", coverAlt: "zer0Gig video cover.", shape: "wide" },
+  { kind: "youtube", id: "7c46_zbH2iY", date: "2026-05-11", title: "zer0Gig full demo: a live ERC-7857 and ERC-8183 marketplace", cover: "/images/social/yt-7c46_zbH2iY.jpg", coverAlt: "zer0Gig full demo video cover.", shape: "wide" },
+  { kind: "youtube", id: "p_MD1tXNsC4", date: "2026-01-31", title: "SentryGate demo: on-chain vault with x402 and IDRX, Base Indonesia Hackathon", cover: "/images/social/yt-p_MD1tXNsC4.jpg", coverAlt: "SentryGate demo video cover.", shape: "wide" },
+];
 
 // Covers were saved to /images/social so the page sends nothing to the networks until a visitor asks.
 export const embeds: Embed[] = [
