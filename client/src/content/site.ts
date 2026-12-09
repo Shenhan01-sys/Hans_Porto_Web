@@ -42,7 +42,7 @@ export const about = {
   lede:
     "I build systems that humans and AI can both understand. Agents that apply for jobs but wait for your approval. Contracts that release money only when the work is verified. ERPs that keep every kitchen's stock honest.",
   paragraphs: [
-    "I am a final-year Information Systems student at Universitas Kristen Duta Wacana. In 2026 my teams took 1st place at the Solve-It Challenge and in a track of the Mantle Turing Test Hackathon, and two of my projects placed at the Indonesia Web3 Hackathon: Lencana 2nd in the Consumer Apps track and Fabius 3rd in the AI Agents track. In December, x407 reached the semi-final live judging at ETHGlobal Agentic Markets. The Applify agent also became my first-author paper, presented orally at ICIC-APTIKOM 2026 and soon published in IEEE Xplore.",
+    "I am a final-year Information Systems student at Universitas Kristen Duta Wacana. In 2026 my teams took 1st place at the Solve-It Challenge and in a track of the Mantle Turing Test Hackathon, and two of my projects placed at the Indonesia Web3 Hackathon: Lencana 2nd in the Consumer Apps track and Fabius 3rd in the AI Agents track. In December, x407 reached the semi-final live judging at ETHGlobal Agentic Markets. The Applify agent also became my first-author paper, presented orally at ICIC-APTIKOM 2026 and published in IEEE Xplore.",
     "Outside the code I lead student teams, assist lab classes at the Faculty of Information Technology, and coach members at PF Gym & Fitness. I was formed at Kolese De Britto by 1L+5C: leadership, with competence, conscience, compassion, commitment and consistency.",
   ],
   facts: [
@@ -74,7 +74,7 @@ export const featured: FeaturedProject[] = [
   {
     id: "applify",
     title: "Applify",
-    outcome: "1st place, Solve-It Challenge 2026. First-author paper at ICIC-APTIKOM 2026.",
+    outcome: "1st place, Solve-It Challenge 2026. First-author paper in IEEE Xplore (ICIC 2026).",
     summary:
       "A job-application agent built on MCP. It finds roles across platforms, ranks the fit, tailors the CV and cover letter, and submits only after you approve.",
     role: "Team lead and full-stack developer, team of 3",
@@ -90,6 +90,7 @@ export const featured: FeaturedProject[] = [
         label: "UKDW news",
         href: "https://ukdw.ac.id/tim-triple-a-ukdw-raih-juara-1-solve-it-challenge-2026-lewat-inovasi-ai-applify/",
       },
+      { label: "IEEE Xplore paper", href: "https://ieeexplore.ieee.org/document/11798792" },
     ],
   },
   {
@@ -354,7 +355,7 @@ export const awards: Award[] = [
   { year: "2026", result: "4th place (Juara Harapan I, Rp 10 million), AI & Digitalization challenge", event: "SENO Hackathon 2026, ITS Surabaya, 11 to 12 November 2026. Team entry, Hans was the sole developer", project: "Reeve" },
   { year: "2026", result: "2nd place", event: "Monad Blitz Jogja Vol. 2, Monad Foundation and Dev Web3 Jogja, Garuda Spark Innovation Hub, 24 October 2026", project: "PrintPitt", image: "/images/work/printpitt.jpg", imageAlt: "PrintPitt landing page: the headline 'The onchain print shop on Monad' beside an isometric photocopier.", fit: "screen" },
   { year: "2026", result: "2nd and 3rd place, two tracks", event: "Indonesia Web3 Hackathon 2026, 228 submissions, Binance Academy and BNB Chain. Lencana 2nd, Consumer Apps track. Fabius 3rd, AI Agents track", project: "Fabius and Lencana", proof: { label: "Finalist post", href: "https://www.instagram.com/p/DejfuU4EzpC/" }, image: "/images/social/ig-DejfuU4EzpC.jpg", imageAlt: "Indonesia Web3 Hackathon cover, co-hosted by Binance Academy, BNB Chain and Coinvestasi, with participants working on laptops.", fit: "screen" },
-  { year: "2026", result: "Paper presented orally, first author", event: "ICIC 2026, the 11th International Conference on Informatics and Computing, Universitas Atma Jaya Yogyakarta. Soon in IEEE Xplore.", project: "Applify", proof: { label: "Certificate", href: "/images/proof/cert-icic-2026.jpg" }, image: "/images/proof/cert-icic-2026.jpg", imageAlt: "ICIC 2026 certificate of appreciation for Hans Gunawan's paper on an applicant-centered autonomous AI agent for job applications.", fit: "paper" },
+  { year: "2026", result: "Paper presented orally, first author", event: "ICIC 2026, the 11th International Conference on Informatics and Computing, Universitas Atma Jaya Yogyakarta. Published in IEEE Xplore.", project: "Applify", proof: { label: "Certificate", href: "/images/proof/cert-icic-2026.jpg" }, image: "/images/proof/cert-icic-2026.jpg", imageAlt: "ICIC 2026 certificate of appreciation for Hans Gunawan's paper on an applicant-centered autonomous AI agent for job applications.", fit: "paper" },
   { year: "2026", result: "1st place, Consumer & Viral DApps track", event: "Mantle Turing Test Hackathon, $8,500 prize", project: "Cult of the Digital Oracle", proof: { label: "Mantle post", href: "https://x.com/Mantle_Official/status/2075596029408514552" }, image: "/images/work/cult-oracle.jpg", imageAlt: "Cult of the Digital Oracle temple screen.", fit: "screen" },
   { year: "2026", result: "1st place", event: "Solve-It Challenge 2026, UKRIDA", project: "Applify", proof: { label: "UKDW news", href: "https://ukdw.ac.id/tim-triple-a-ukdw-raih-juara-1-solve-it-challenge-2026-lewat-inovasi-ai-applify/" }, image: "/images/work/applify.jpg", imageAlt: "Applify landing page.", fit: "screen" },
   { year: "2026", result: "Accepted, cohort 10", event: "Uniswap Hook Incubator, Atrium Academy and Uniswap Foundation", project: "Fluxa", image: "/images/work/uhi10-square.jpg", imageAlt: "Uniswap Hook Incubator cohort 10 acceptance graphic with Hans's photo.", fit: "paper" },
@@ -386,10 +387,9 @@ export const publications: Paper[] = [
   {
     year: "2026",
     title: "Development of an Applicant-Centered Autonomous AI Agent for Job Vacancy Application",
-    venue: "ICIC-APTIKOM 2026, Yogyakarta",
-    role: "First author. Presented orally on 8 to 9 October 2026, to be published in IEEE Xplore.",
-    status: "Soon published",
-    link: { label: "Certificate", href: "/images/proof/cert-icic-2026.jpg" },
+    venue: "ICIC 2026, IEEE, pp. 1-6",
+    role: "First author, with co-authors from UKDW, Chulalongkorn University, Hallym University and Christ University. Presented orally on 8 to 9 October 2026. DOI 10.1109/ICIC71916.2026.11798792.",
+    link: { label: "IEEE Xplore", href: "https://ieeexplore.ieee.org/document/11798792" },
     page: "/images/proof/paper-icic-2026.jpg",
   },
   {
@@ -559,6 +559,7 @@ export interface Update {
 }
 
 export const updates: Update[] = [
+  { date: "2026-12-01", title: "Applify paper published in IEEE Xplore", text: "My first-author paper on Applify, an applicant-centered autonomous AI agent for job applications, is now in IEEE Xplore (ICIC 2026, pp. 1-6). In testing it pulled 189 vacancies from ten platforms and filled 614 of 614 application fields.", image: "/images/proof/paper-icic-2026.jpg", imageAlt: "First page of the ICIC 2026 paper on an applicant-centered autonomous AI agent for job vacancy application.", link: { label: "Read on IEEE Xplore", href: "https://ieeexplore.ieee.org/document/11798792" } },
   { date: "2026-12-08", title: "x407 reaches the ETHGlobal semi-final", text: "Barter and credit rails for AI agents on Hedera advanced to the semi-final live judging at ETHGlobal Agentic Markets.", image: "/images/work/x407.jpg", imageAlt: "x407 landing page.", link: { label: "ETHGlobal showcase", href: "https://ethglobal.com/showcase/x407-f1pfc" } },
   { date: "2026-11-14", title: "x207 and Snacc shipped at the NEAR Hackathon", text: "x207, a solo build, lets agents barter assets on credit and settle with one net payment; its MCP server is on Glama. Snacc, built with a team of 3, is NFTs that eat a memecoin.", image: "/images/work/x207.jpg", imageAlt: "x207 landing page.", link: { label: "Open x207", href: "https://x207.vercel.app" } },
   { date: "2026-10-16", title: "Fabius and Lencana reach the Indonesia Web3 Hackathon final", text: "Two of the final 10 projects, out of 228 submissions, at the hackathon co-hosted by Binance Academy, BNB Chain and Coinvestasi. Final result: Lencana took 2nd place in the Consumer Apps track and Fabius 3rd place in the AI Agents track.", image: "/images/work/fabius.jpg", imageAlt: "Fabius landing page.", link: { label: "Finalist post on Instagram", href: "https://www.instagram.com/p/DejfuU4EzpC/" } },
