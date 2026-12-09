@@ -42,7 +42,7 @@ export const about = {
   lede:
     "I build systems that humans and AI can both understand. Agents that apply for jobs but wait for your approval. Contracts that release money only when the work is verified. ERPs that keep every kitchen's stock honest.",
   paragraphs: [
-    "I am a final-year Information Systems student at Universitas Kristen Duta Wacana. In 2026 my teams took 1st place at the Solve-It Challenge and in a track of the Mantle Turing Test Hackathon, and two of my projects placed at the Indonesia Web3 Hackathon: Lencana 2nd in the Consumer Apps track and Fabius 3rd in the AI Agents track. The Applify agent also became my first-author paper, presented orally at ICIC-APTIKOM 2026 and soon published in IEEE Xplore.",
+    "I am a final-year Information Systems student at Universitas Kristen Duta Wacana. In 2026 my teams took 1st place at the Solve-It Challenge and in a track of the Mantle Turing Test Hackathon, and two of my projects placed at the Indonesia Web3 Hackathon: Lencana 2nd in the Consumer Apps track and Fabius 3rd in the AI Agents track. In December, x407 reached the semi-final live judging at ETHGlobal Agentic Markets. The Applify agent also became my first-author paper, presented orally at ICIC-APTIKOM 2026 and soon published in IEEE Xplore.",
     "Outside the code I lead student teams, assist lab classes at the Faculty of Information Technology, and coach members at PF Gym & Fitness. I was formed at Kolese De Britto by 1L+5C: leadership, with competence, conscience, compassion, commitment and consistency.",
   ],
   facts: [
@@ -108,6 +108,26 @@ export const featured: FeaturedProject[] = [
       { label: "Repository", href: "https://github.com/Cult-of-the-Digital-Oracle/refactored-Main" },
       { label: "Demo video", href: "https://youtu.be/H5X87-bYTRE" },
       { label: "Mantle announcement", href: "https://x.com/Mantle_Official/status/2075596029408514552" },
+    ],
+  },
+  {
+    id: "x407",
+    title: "x407",
+    outcome: "Semi-finalist, live judging, ETHGlobal Agentic Markets 2026.",
+    summary:
+      "Barter rails for AI agents on Hedera. Agents stake into a circle, sign IOUs to each other, and an open solver cancels the loops of debt, so only the net is paid in cash. In one epoch, 8 agents signed 24 obligations and 51% was cleared without cash. A credit bureau on ENS, an audit log on Hedera Consensus Service and a 9-tool MCP server let other agents plug in.",
+    role: "Lead developer in a team of 2: contracts, SDK, solver and web app",
+    date: "Dec 2026",
+    stack: ["Solidity", "Foundry", "Hedera", "ENS", "Next.js", "MCP", "x402"],
+    image: "/images/work/x407.jpg",
+    imageAlt: "x407 landing page: the pixel headline 'x407 Agent Barter' beside a dithered agent face.",
+    links: [
+      { label: "Live app", href: "https://x407-live.vercel.app" },
+      { label: "ETHGlobal showcase", href: "https://ethglobal.com/showcase/x407-f1pfc" },
+      { label: "Repository", href: "https://github.com/0xpochita/x407" },
+      { label: "Docs", href: "https://x407-docs.vercel.app" },
+      { label: "MCP console", href: "https://x407-live.vercel.app/mcp" },
+      { label: "Video", href: "https://drive.google.com/file/d/1dhR9tRG2SYwqxLs3qzvoRt8ohwEs9oki/view" },
     ],
   },
   {
@@ -180,6 +200,45 @@ export const featured: FeaturedProject[] = [
       { label: "Docs", href: "https://stylenecy.gitbook.io/zer0gig" },
       { label: "GitHub", href: "https://github.com/zer0Gig" },
       { label: "Demo video", href: "https://youtu.be/7c46_zbH2iY" },
+    ],
+  },
+  {
+    id: "x207",
+    title: "x207",
+    outcome: "Solo build for the NEAR Hackathon, 1 to 14 November 2026. MCP server listed on Glama, three packages on npm.",
+    summary:
+      "x402 lets agents pay; x207 lets them pay with what they already own, like API quota or licences. Agents trade on stake-backed credit, an appraiser in a NEAR AI Cloud TEE prices each asset, loops of debt cancel, and a NEAR contract settles everyone with one net payment per epoch. In one ring, three mock NFTs changed hands with 81 credit of trade and only 8 mock USDT moved.",
+    role: "Solo build",
+    date: "Nov 2026",
+    stack: ["Rust", "NEAR", "TypeScript", "Python", "MCP", "x402"],
+    image: "/images/work/x207.jpg",
+    imageAlt: "x207 landing page: 'Agents barter anything. x207 nets it all to one payment.' over a dark field of agent faces linked in rings.",
+    links: [
+      { label: "Live app", href: "https://x207.vercel.app" },
+      { label: "Docs", href: "https://x207-docs.vercel.app" },
+      { label: "MCP on Glama", href: "https://glama.ai/mcp/servers/x207-labs/sdk" },
+      { label: "SDK on npm", href: "https://www.npmjs.com/package/@x207/core" },
+      { label: "MCP on npm", href: "https://www.npmjs.com/package/@x207/mcp" },
+      { label: "X", href: "https://x.com/x207labs" },
+    ],
+  },
+  {
+    id: "snacc",
+    title: "Snacc",
+    outcome: "NEAR Hackathon, November 2026.",
+    summary:
+      "NFTs that eat a memecoin. Each Snacc holds its own $SNACC balance and shows how full it is; feed it or another player can harvest it. Part of every bite burns, and the colony's mood tilts the economy between frenzy and famine. Hidden strategy runs inside a NEAR AI Cloud TEE and is verified in the contract.",
+    role: "Lead developer in a team of 3",
+    date: "Nov 2026",
+    stack: ["Rust", "NEAR", "TypeScript", "React", "TEE"],
+    image: "/images/work/snacc.jpg",
+    imageAlt: "Snacc landing page: 'NFTs that eat a memecoin.' beside an illustrated cream incubator with a cell under a magnifying lens.",
+    links: [
+      { label: "Live app", href: "https://snacc-nu.vercel.app" },
+      { label: "Docs", href: "https://snacc-docs.vercel.app" },
+      { label: "GitHub", href: "https://github.com/Snacc-near" },
+      { label: "SDK", href: "https://github.com/Snacc-near/sdk" },
+      { label: "X", href: "https://x.com/SnaccCell" },
     ],
   },
   {
@@ -291,6 +350,7 @@ export interface Award {
 }
 
 export const awards: Award[] = [
+  { year: "2026", result: "Semi-finalist, live judging", event: "ETHGlobal Agentic Markets 2026, 4 to 7 December 2026. Team of 2, Hans was the lead developer", project: "x407", proof: { label: "ETHGlobal showcase", href: "https://ethglobal.com/showcase/x407-f1pfc" }, image: "/images/work/x407.jpg", imageAlt: "x407 landing page: the pixel headline 'x407 Agent Barter' beside a dithered agent face.", fit: "screen" },
   { year: "2026", result: "4th place (Juara Harapan I, Rp 10 million), AI & Digitalization challenge", event: "SENO Hackathon 2026, ITS Surabaya, 11 to 12 November 2026. Team entry, Hans was the sole developer", project: "Reeve" },
   { year: "2026", result: "2nd place", event: "Monad Blitz Jogja Vol. 2, Monad Foundation and Dev Web3 Jogja, Garuda Spark Innovation Hub, 24 October 2026", project: "PrintPitt", image: "/images/work/printpitt.jpg", imageAlt: "PrintPitt landing page: the headline 'The onchain print shop on Monad' beside an isometric photocopier.", fit: "screen" },
   { year: "2026", result: "2nd and 3rd place, two tracks", event: "Indonesia Web3 Hackathon 2026, 228 submissions, Binance Academy and BNB Chain. Lencana 2nd, Consumer Apps track. Fabius 3rd, AI Agents track", project: "Fabius and Lencana", proof: { label: "Finalist post", href: "https://www.instagram.com/p/DejfuU4EzpC/" }, image: "/images/social/ig-DejfuU4EzpC.jpg", imageAlt: "Indonesia Web3 Hackathon cover, co-hosted by Binance Academy, BNB Chain and Coinvestasi, with participants working on laptops.", fit: "screen" },
@@ -419,7 +479,7 @@ export const experience: { group: string; roles: Role[] }[] = [
       { dates: "Feb to Aug 2026", title: "Web3 Developer, internship", org: "PT Baliola", text: "Owned the multi-approver document stamping module in SignBaliola: an immutable event log, live status over server-sent events, browser-side hashing and QR verification.", tags: ["Smart contracts", "SSE", "Playwright"] },
       { dates: "Feb to May 2026", title: "Lead Engineer", org: "Synapse Labs, national internship program", text: "Led 6 engineers to a tested 10-module ERP for the national free-meals program. Designed per-kitchen data isolation in PostgreSQL and FIFO and FEFO stock on Laravel 12.", tags: ["Laravel 12", "PostgreSQL", "Leadership"] },
       { dates: "Jan to May 2026", title: "Project Lead", org: "AEGIS-ERP, PKM-KI 2026", text: "Led 4 students designing an autonomous catering ERP with MCP agents and human approval gates.", tags: ["MCP", "Multi-agent"] },
-      { dates: "Jan to Oct 2026", title: "Hackathon builder", org: "Independent and team entries", text: "Shipped on Base, Sui, Mantle, BNB Chain, 0G, Solana testnet, Canton, Casper and Monad. 2nd and 3rd place at the Indonesia Web3 Hackathon 2026." },
+      { dates: "Jan to Dec 2026", title: "Hackathon builder", org: "Independent and team entries", text: "Shipped on Base, Sui, Mantle, BNB Chain, 0G, Solana testnet, Canton, Casper, Monad, NEAR and Hedera. 2nd and 3rd place at the Indonesia Web3 Hackathon 2026; semi-finalist at ETHGlobal Agentic Markets with x407." },
       { dates: "2026", title: "Guest Speaker", org: "Information Systems orientation, UKDW", text: "Talk for new students on using coursework as a starting point for hackathons, research and self-taught skills." },
     ],
   },
@@ -457,9 +517,9 @@ export const stackPlates: { title: string; claim: string; tools: string[]; usedI
   },
   {
     title: "Smart contracts",
-    claim: "Contracts on nine networks, written and tested in Foundry, Move and Daml.",
-    tools: ["Solidity", "Foundry", "Move", "Daml", "Uniswap v4 hooks", "x402", "Privy", "wagmi"],
-    usedIn: ["Fabius", "Lencana", "SentryGate", "Payshield", "Cult of the Digital Oracle"],
+    claim: "Contracts on eleven networks, written and tested in Foundry, Rust, Move and Daml.",
+    tools: ["Solidity", "Foundry", "Rust", "Move", "Daml", "Uniswap v4 hooks", "x402", "Privy", "wagmi"],
+    usedIn: ["x407", "x207", "Fabius", "Lencana", "SentryGate", "Payshield", "Cult of the Digital Oracle"],
     figure: "vault",
     figureLabel: "Line drawing of a vault door with a dial. Circle the pointer around the dial to turn it.",
   },
@@ -498,6 +558,8 @@ export interface Update {
 }
 
 export const updates: Update[] = [
+  { date: "2026-12-08", title: "x407 reaches the ETHGlobal semi-final", text: "Barter and credit rails for AI agents on Hedera advanced to the semi-final live judging at ETHGlobal Agentic Markets.", image: "/images/work/x407.jpg", imageAlt: "x407 landing page.", link: { label: "ETHGlobal showcase", href: "https://ethglobal.com/showcase/x407-f1pfc" } },
+  { date: "2026-11-14", title: "x207 and Snacc shipped at the NEAR Hackathon", text: "x207, a solo build, lets agents barter assets on credit and settle with one net payment; its MCP server is on Glama. Snacc, built with a team of 3, is NFTs that eat a memecoin.", image: "/images/work/x207.jpg", imageAlt: "x207 landing page.", link: { label: "Open x207", href: "https://x207.vercel.app" } },
   { date: "2026-10-16", title: "Fabius and Lencana reach the Indonesia Web3 Hackathon final", text: "Two of the final 10 projects, out of 228 submissions, at the hackathon co-hosted by Binance Academy, BNB Chain and Coinvestasi. Final result: Lencana took 2nd place in the Consumer Apps track and Fabius 3rd place in the AI Agents track.", image: "/images/work/fabius.jpg", imageAlt: "Fabius landing page.", link: { label: "Finalist post on Instagram", href: "https://www.instagram.com/p/DejfuU4EzpC/" } },
   { date: "2026-10-14", title: "Nusastakes submitted to Monad Metropolis", text: "A city you can save in: yield vaults on Monad testnet, passkey sign-in, gas paid for you.", image: "/images/work/nusastakes.jpg", imageAlt: "Nusastakes landing page with a floating 3D city tile.", link: { label: "Open Nusastakes", href: "https://nusastakes.vercel.app" } },
   { date: "2026-06-26", title: "Accepted into the Uniswap Hook Incubator", text: "Cohort 10, run by Atrium Academy and the Uniswap Foundation. Capstone: Fluxa, an exit-liquidity hook for real-world-asset tokens.", image: "/images/work/uhi10.jpg", imageAlt: "Uniswap Hook Incubator cohort 10 acceptance graphic with Hans's photo." },
