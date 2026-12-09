@@ -2,7 +2,7 @@ import { RevealMedia, useRevealGroup } from "@/components/fx/reveal";
 import { ScrambleHeading } from "@/components/fx/text";
 import { ScrambleLabel } from "@/components/site/scramble-label";
 import { SocialWall } from "@/components/site/social-wall";
-import { demos, updates } from "@/content/site";
+import { updates } from "@/content/site";
 
 export const fmtDate = (d?: string) =>
   d ? (d.length === 4 ? d : new Date(d).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" })) : "";
@@ -52,14 +52,6 @@ export function Updates() {
           </li>
         ))}
       </ul>
-
-      <div className="wrap mt-section">
-        <SocialWall
-          items={demos}
-          title="Demo videos"
-          intro="Pitches and walkthroughs of my projects. A video loads only when you open it."
-        />
-      </div>
 
       <div className="wrap mt-section">
         <SocialWall />
