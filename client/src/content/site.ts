@@ -467,7 +467,7 @@ export const experience: { group: string; roles: Role[] }[] = [
     group: "Now",
     roles: [
       { dates: "Aug 2025 to now", title: "Teaching Assistant", org: "Faculty of Information Technology, UKDW", text: "Runs lab sessions on database design, SQL and web frameworks, and checks student work in labs and exams.", tags: ["SQL", "PL/SQL", "Laravel"] },
-      { dates: "Oct 2025 to now", title: "Technical Division", org: "BCC UKDW, Blockchain Club Community", text: "Runs Web3 study groups on Move, Sui and Base, including a Base mini-app group before a Base hackathon in January 2026.", tags: ["Sui", "Base"], link: { label: "bccukdw.xyz", href: "https://bccukdw.xyz/" } },
+      { dates: "Oct 2026 to now", title: "Chair", org: "BCC UKDW, Blockchain Club Community", text: "Leads the campus blockchain club, after a year in its technical division.", tags: ["Leadership", "Web3"], link: { label: "bccukdw.xyz", href: "https://bccukdw.xyz/" } },
       { dates: "Jan 2026 to now", title: "Founder", org: "AMPERA", text: "Designed a crowdfunding model that routes investor money into village solar, micro-hydro and biomass, with AI site surveys. The PLN ICE 2026 entry did not pass qualification.", tags: ["Energy", "Fintech"] },
       { dates: "Jul 2026 to now", title: "Freelance Full-stack Developer", org: "Kebaya Oma", text: "Specified and built a tablet point of sale, paid and live at the shop, with QRIS checkout, rentals with WhatsApp reminders, thermal receipts and offline sync.", tags: ["Next.js", "Supabase"] },
       { dates: "Dec 2023 to now", title: "Fitness Coach", org: "PF Gym & Fitness", text: "Coaches members on technique and training programs, and looks after administration and equipment." },
@@ -476,10 +476,11 @@ export const experience: { group: string; roles: Role[] }[] = [
   {
     group: "2026",
     roles: [
+      { dates: "Oct 2025 to Oct 2026", title: "Technical Division", org: "BCC UKDW, Blockchain Club Community", text: "Ran Web3 study groups on Move, Sui and Base, including a Base mini-app group before a Base hackathon in January 2026.", tags: ["Sui", "Base"] },
       { dates: "Feb to Aug 2026", title: "Web3 Developer, internship", org: "PT Baliola", text: "Owned the multi-approver document stamping module in SignBaliola: an immutable event log, live status over server-sent events, browser-side hashing and QR verification.", tags: ["Smart contracts", "SSE", "Playwright"] },
       { dates: "Feb to May 2026", title: "Lead Engineer", org: "Synapse Labs, national internship program", text: "Led 6 engineers to a tested 10-module ERP for the national free-meals program. Designed per-kitchen data isolation in PostgreSQL and FIFO and FEFO stock on Laravel 12.", tags: ["Laravel 12", "PostgreSQL", "Leadership"] },
       { dates: "Jan to May 2026", title: "Project Lead", org: "AEGIS-ERP, PKM-KI 2026", text: "Led 4 students designing an autonomous catering ERP with MCP agents and human approval gates.", tags: ["MCP", "Multi-agent"] },
-      { dates: "Jan to Dec 2026", title: "Hackathon builder", org: "Independent and team entries", text: "Shipped on Base, Sui, Mantle, BNB Chain, 0G, Solana testnet, Canton, Casper, Monad, NEAR and Hedera. 2nd and 3rd place at the Indonesia Web3 Hackathon 2026; semi-finalist at ETHGlobal Agentic Markets with x407." },
+      { dates: "Jan to Dec 2026", title: "Hackathon builder", org: "Independent and team entries", text: "Shipped on Base, Sui, Mantle, BNB Chain, 0G, Solana testnet, Canton, Casper, Monad, NEAR and Hedera. 2nd and 3rd place at the Indonesia Web3 Hackathon 2026; semi-finalist at ETHGlobal Agentic Markets with x407 as lead developer in a team of 2. At the NEAR Hackathon, built x207 solo and led development of Snacc in a team of 3." },
       { dates: "2026", title: "Guest Speaker", org: "Information Systems orientation, UKDW", text: "Talk for new students on using coursework as a starting point for hackathons, research and self-taught skills." },
     ],
   },
