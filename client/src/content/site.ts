@@ -586,10 +586,12 @@ export type Embed = {
   | { kind: "drive"; id: string }
 );
 
-// Project demos and pitches, newest first. Covers are saved in /images/social like the wall below.
-export const demos: Embed[] = [
+
+// Posts and project videos, newest first. Covers were saved to /images/social so the page sends nothing to the networks until a visitor asks.
+export const embeds: Embed[] = [
   { kind: "drive", id: "1dhR9tRG2SYwqxLs3qzvoRt8ohwEs9oki", date: "2026-12-08", title: "x407: semi-final live judging at ETHGlobal Agentic Markets", cover: "/images/work/x407.jpg", coverAlt: "x407 landing page.", shape: "wide" },
   { kind: "youtube", id: "RB9hKSLarJo", date: "2026-10-27", title: "JitsuinFi: private invoice financing on Zcash, ZECATHON 2026", cover: "/images/social/yt-RB9hKSLarJo.jpg", coverAlt: "JitsuinFi video cover.", shape: "wide" },
+  { kind: "instagram", url: "https://www.instagram.com/p/DejfuU4EzpC/", date: "2026-10-16", title: "Indonesia Web3 Hackathon 2026 finalists, with Fabius and Lencana (final result: Lencana 2nd, Fabius 3rd)", cover: "/images/social/ig-DejfuU4EzpC.jpg", coverAlt: "Indonesia Web3 Hackathon cover with participants working on laptops.", shape: "square" },
   { kind: "youtube", id: "_TShq9aBE7I", date: "2026-10-13", title: "Nusastakes pitch: every city is a fund, Monad Metropolis", cover: "/images/social/yt-_TShq9aBE7I.jpg", coverAlt: "Nusastakes pitch video cover.", shape: "wide" },
   { kind: "youtube", id: "dUHetP5nkkg", date: "2026-10-13", title: "Nusastakes live demo on Monad testnet", cover: "/images/social/yt-dUHetP5nkkg.jpg", coverAlt: "Nusastakes live demo video cover.", shape: "wide" },
   { kind: "youtube", id: "J6NDZihN0oY", date: "2026-10-13", title: "Nusastakes and Chainlink CRE: the workflow that guards each city's money", cover: "/images/social/yt-J6NDZihN0oY.jpg", coverAlt: "Nusastakes Chainlink CRE video cover.", shape: "wide" },
@@ -604,13 +606,8 @@ export const demos: Embed[] = [
   { kind: "youtube", id: "sILtepxqsEY", date: "2026-08-22", title: "AMPERA pitch deck, PLN ICE 2026", cover: "/images/social/yt-sILtepxqsEY.jpg", coverAlt: "AMPERA pitch deck video cover.", shape: "wide" },
   { kind: "youtube", id: "BqNcj_qO43A", date: "2026-06-10", title: "zer0Gig: the agentic economy on 0G", cover: "/images/social/yt-BqNcj_qO43A.jpg", coverAlt: "zer0Gig video cover.", shape: "wide" },
   { kind: "youtube", id: "7c46_zbH2iY", date: "2026-05-11", title: "zer0Gig full demo: a live ERC-7857 and ERC-8183 marketplace", cover: "/images/social/yt-7c46_zbH2iY.jpg", coverAlt: "zer0Gig full demo video cover.", shape: "wide" },
-  { kind: "youtube", id: "p_MD1tXNsC4", date: "2026-01-31", title: "SentryGate demo: on-chain vault with x402 and IDRX, Base Indonesia Hackathon", cover: "/images/social/yt-p_MD1tXNsC4.jpg", coverAlt: "SentryGate demo video cover.", shape: "wide" },
-];
-
-// Covers were saved to /images/social so the page sends nothing to the networks until a visitor asks.
-export const embeds: Embed[] = [
-  { kind: "instagram", url: "https://www.instagram.com/p/DejfuU4EzpC/", date: "2026-10-16", title: "Indonesia Web3 Hackathon 2026 finalists, with Fabius and Lencana (final result: Lencana 2nd, Fabius 3rd)", cover: "/images/social/ig-DejfuU4EzpC.jpg", coverAlt: "Indonesia Web3 Hackathon cover with participants working on laptops.", shape: "square" },
   { kind: "instagram", url: "https://www.instagram.com/p/DUQKLp4k6RV/", date: "2026-02-02", title: "Rector's Cup 2025: Information Systems A takes 3rd in men's basketball", cover: "/images/social/ig-DUQKLp4k6RV.jpg", coverAlt: "Rector's Cup 2025 poster with the Duta Wacana and Rector Cup logos.", shape: "square" },
+  { kind: "youtube", id: "p_MD1tXNsC4", date: "2026-01-31", title: "SentryGate demo: on-chain vault with x402 and IDRX, Base Indonesia Hackathon", cover: "/images/social/yt-p_MD1tXNsC4.jpg", coverAlt: "SentryGate demo video cover.", shape: "wide" },
   { kind: "x", url: "https://twitter.com/Moving_03/status/2013842227274108993", date: "2026-01-21", title: "Sui dev workshop at Gadjah Mada University, where Payshield started", shape: "text" },
   { kind: "instagram", url: "https://www.instagram.com/p/DTuce7zEw_b/", date: "2026-01-21", title: "UGM Blockchain Club and Sui Indonesia workshop", cover: "/images/social/ig-DTuce7zEw_b.jpg", coverAlt: "Event poster with the UGM Blockchain Club and Sui Indonesia logos and two participants.", shape: "square" },
   { kind: "linkedin", urn: "urn:li:ugcPost:7417940591713443840", date: "2026-01-16", title: "LinkedIn update", shape: "text" },
