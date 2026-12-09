@@ -78,14 +78,15 @@ export const PROFILE_CONTEXT = `# Hans Gunawan: profile
 
 ## Experience
 - Teaching Assistant, Faculty of Information Technology, UKDW (August 2025 to now): runs lab sessions on database design, SQL and web frameworks.
-- Technical Division, BCC UKDW, the Blockchain Club Community also known as the DutaWacana Web3 Community (October 2025 to now): runs Web3 study groups on Move, Sui and Base. Site: https://bccukdw.xyz/
+- Chair, BCC UKDW, the Blockchain Club Community also known as the DutaWacana Web3 Community (October 2026 to now): leads the campus blockchain club. Site: https://bccukdw.xyz/
+- Technical Division, BCC UKDW (October 2025 to October 2026): ran Web3 study groups on Move, Sui and Base.
 - Founder and CEO, AMPERA (January 2026 to now).
 - Fitness Coach, PF Gym & Fitness (December 2023 to now).
 - Web3 Developer internship, PT Baliola (February to August 2026, ended): owned the multi-approver document stamping module in SignBaliola, with an immutable event log, live status over server-sent events, browser-side hashing and QR verification.
 - Lead Engineer, ERP MBG, Synapse Labs national internship program (February to May 2026), team of 6.
 - Freelance full-stack developer, Kebaya Oma, paid client (July 2026 to now).
 - Project Lead, AEGIS-ERP, PKM-KI 2026 (January to May 2026), team of 4.
-- Hackathon builder (January to December 2026): shipped on Base, Sui, Mantle, BNB Chain, 0G, Solana testnet, Canton, Casper, Monad, NEAR and Hedera.
+- Hackathon builder (January to December 2026): shipped on Base, Sui, Mantle, BNB Chain, 0G, Solana testnet, Canton, Casper, Monad, NEAR and Hedera. Lead developer of x407 (team of 2, ETHGlobal semi-finalist) and Snacc (team of 3); built x207 solo.
 - Guest speaker at the UKDW Information Systems new-student orientation (2026), talk on using coursework as a starting point for hackathons, research and self-taught skills.
 - Project Manager and full-stack developer, SmartDev Academic LMS (August to December 2025).
 - Project Manager, "King of the Court" badminton open (August to December 2025): 100 players, 25-person committee, IDR 4.1M budget closed with an IDR 937K surplus, 90% participant satisfaction.
