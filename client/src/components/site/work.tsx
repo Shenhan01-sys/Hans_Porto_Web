@@ -379,12 +379,16 @@ function Archive() {
             <span className="col-start-2 text-ink-2 lg:col-start-auto">{p.what}</span>
             <span className="col-start-2 font-mono text-small text-ink-3 lg:col-start-auto">{p.stack}</span>
             <span className="col-start-2 lg:col-start-auto">
-              {p.link ? (
-                <a href={p.link.href} target="_blank" rel="noopener noreferrer" className="link inline-flex min-h-[44px] items-center font-mono text-small lg:min-h-0">
-                  <ScrambleLabel text={p.link.label} />
-                  <span aria-hidden="true">&nbsp;↗</span>
-                  <span className="sr-only">(opens in a new tab)</span>
-                </a>
+              {p.links?.length ? (
+                <span className="flex flex-wrap gap-x-4 lg:flex-col lg:gap-x-0">
+                  {p.links.map((l) => (
+                    <a key={l.href} href={l.href} target="_blank" rel="noopener noreferrer" className="link inline-flex min-h-[44px] items-center font-mono text-small lg:min-h-0">
+                      <ScrambleLabel text={l.label} />
+                      <span aria-hidden="true">&nbsp;↗</span>
+                      <span className="sr-only">(opens in a new tab)</span>
+                    </a>
+                  ))}
+                </span>
               ) : (
                 <span className="font-mono text-small text-ink-3">No public link</span>
               )}
