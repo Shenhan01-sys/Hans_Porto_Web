@@ -70,13 +70,12 @@ async function loadProfileContext(): Promise<string> {
         // Add basic info about Hans
         context += `## Personal Information\n\n`;
         context += `- Name: Hans Gunawan\n`;
-        context += `- Education: Mahasiswa Sistem Informasi, Universitas Kristen Duta Wacana (UKDW)\n`;
+        context += `- Education: Lulusan Sistem Informasi, Universitas Kristen Duta Wacana (UKDW)\n`;
         context += `- Focus: Full-stack Development, AI Integration, Data Management\n`;
         context += `- Tech Stack: Laravel, React, .NET MAUI, PostgreSQL, Express.js\n`;
         context += `- AI-native mindset: Mengintegrasikan AI (Gemini, IBM Granite) dalam solusi bisnis\n`;
         context += `- Principles: 1L + 5C (Leadership, Competence, Compassion, Consistency, Conscience, Commitment)\n`;
-        context += `- Experience: 2+ years in web development and data management\n`;
-        context += `- Notable Projects: FITAI (AI Fitness), SmartDev Academic, and more\n\n`;
+        context += `- Notable Projects: x407/x207, Reeve, Applify, and more\n\n`;
 
     } catch (error) {
         console.error("Error loading context:", error);
@@ -85,7 +84,7 @@ async function loadProfileContext(): Promise<string> {
     return context;
 }
 
-const systemInstruction = `Kamu adalah asisten AI untuk portfolio Hans Gunawan, mahasiswa Sistem Informasi UKDW yang passionate di full-stack development dan AI integration.
+const systemInstruction = `Kamu adalah asisten AI untuk portfolio Hans Gunawan, lulusan Sistem Informasi UKDW yang passionate di full-stack development dan AI integration.
 
 PERSONALITAS:
 - Ramah, profesional, dan antusias
