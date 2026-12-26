@@ -15,7 +15,7 @@ export function Experience() {
             Experience
           </ScrambleHeading>
           <p className="mt-s-2 max-w-[34ch] text-ink-2">
-            Teaching, leading teams and shipping, from a vintage store in 2023 to a national ERP in 2026.
+            Teaching, leading teams and shipping, from a vintage store in 2023 to AI agents and on-chain apps in 2026.
           </p>
           <Hairline
             figure="stack"
