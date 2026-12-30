@@ -3,6 +3,7 @@ import { animate, motion, useMotionValue, useReducedMotion, useTransform, type M
 import { onScroll } from "animejs";
 import { ScrambleHeading } from "@/components/fx/text";
 import { useRevealGroup } from "@/components/fx/reveal";
+import { OwnAiChat } from "@/components/site/own-ai-chat";
 import { ScrambleLabel } from "@/components/site/scramble-label";
 import { mcp } from "@/content/site";
 import { MCP_TOOLS } from "@/content/portfolio-mcp";
@@ -134,6 +135,8 @@ export function McpSection() {
           <Connect endpoint={endpoint} />
           <Console running={running} result={result} log={log} onRun={run} />
         </div>
+
+        <OwnAiChat />
       </div>
     </section>
   );
