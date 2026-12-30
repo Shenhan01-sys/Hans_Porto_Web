@@ -646,6 +646,26 @@ export const mcp = {
   ],
 };
 
+export const ownAiChat = {
+  title: "Or ask right here",
+  lede: "Chat with this portfolio on your own ChatGPT, Claude or Gemini account. It calls the same six tools, so the answers come from this page's data.",
+  privacy: "Runs on TensorPass AI Connect. Your questions go to the AI account you choose, or to TensorPass for a free answer. AI can be wrong.",
+  heading: "Ask about Hans",
+  intro: "Ask about my projects, prizes or experience.",
+  placeholder: "Ask about a project or role",
+  toolLabels: {
+    get_profile: "Reading the profile",
+    list_projects: "Looking through the projects",
+    get_project: "Opening a project",
+    list_recognition: "Checking the prizes",
+    get_experience: "Reading the experience",
+    how_to_contact: "Finding the contact details",
+  },
+  email: "hansgunawan775@gmail.com",
+  system:
+    "You answer questions about Hans Gunawan for visitors of the portfolio, such as recruiters. Call the tools before you state a fact about Hans, and use only what they return. When the tools do not hold the answer, say so and offer the contact details. State each prize with its exact place, and say when a team won it. Refer to Hans by name or as they. Keep answers short.",
+};
+
 /* ---------------- contact ---------------- */
 
 export const contact = {
